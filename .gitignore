@@ -1,0 +1,15 @@
+# Build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Generated output files
+wire.ply
+mesh.ply
+centerline.csv
+
+# OS
+.DS_Store
+Thumbs.db
